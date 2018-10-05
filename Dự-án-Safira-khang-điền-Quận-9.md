@@ -1,0 +1,1 @@
+[Mở bán dự án căn hộ safira khang điền Quận 9](https://tintuc-batdongsan.info/bat-dong-san/mo-ban-du-an-safira-khang-dien-quan-9-hcm/)
